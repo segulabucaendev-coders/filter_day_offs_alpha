@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/blog/ns/1.0'>
+	<title>Mail Filters</title>
+	<entry>
+		<category term='filter'></category>
+		<title>Filtre Conges Alpha</title>
+		<apps:property name='from' value='no.reply@segula.fr'/>
+		<apps:property name='subject' value='Votre demande de congé(s) du'/>
+		<apps:property name='forwardTo' value='corentin.dumas@segula.fr'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+	</entry>
+</feed>
